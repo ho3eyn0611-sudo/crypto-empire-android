@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101a27"><title>CRYPTO EMPIRE V1.0</title>
+<style>
+:root{--bg:#0b1220;--panel:#131f30;--panel2:#19283b;--line:#2b3d54;--text:#eef5ff;--muted:#9db0c7;--green:#39d49a;--gold:#f2bd58;--red:#ff7474;--blue:#69b8ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#1d3550 0,#0b1220 48%);color:var(--text);font-family:Tahoma,Arial,sans-serif;font-size:14px}.app{max-width:760px;margin:auto;padding:14px 12px 90px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.brand{font-weight:900;letter-spacing:1px;font-size:18px}.brand span{color:var(--green)}.pill{font-size:11px;color:var(--green);border:1px solid #286c59;background:#12372f;padding:6px 9px;border-radius:20px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.stat,.panel{background:linear-gradient(145deg,#17263a,#101a29);border:1px solid var(--line);border-radius:15px;padding:12px}.stat small{color:var(--muted);display:block;margin-bottom:7px}.stat strong{font-size:18px;direction:ltr;display:block;text-align:right}.green{color:var(--green)}.gold{color:var(--gold)}.blue{color:var(--blue)}.red{color:var(--red)}.section{display:flex;align-items:center;justify-content:space-between;margin:18px 2px 9px}.section h2{font-size:15px;margin:0}.sub{color:var(--muted);font-size:11px}.farm{position:relative;overflow:hidden;min-height:180px;background:linear-gradient(145deg,#18334a,#102336 60%,#142b3b);border:1px solid #31516b;border-radius:16px;padding:14px}.farm:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 49%,#ffffff08 50%,transparent 51%),linear-gradient(0deg,transparent 49%,#ffffff08 50%,transparent 51%);background-size:35px 35px;opacity:.5}.farm>*{position:relative}.farmhead{display:flex;justify-content:space-between;align-items:center}.building{font-size:42px;text-align:center;margin:15px 0 6px}.slots{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}.slot{background:#0b1725bd;border:1px solid #436078;border-radius:9px;padding:7px 10px;font-size:11px;display:flex;align-items:center;gap:7px}.slot-photo{width:42px;height:34px;object-fit:contain;background:#eef2f5;border-radius:6px;padding:2px}.progress{height:7px;border-radius:8px;background:#293b50;overflow:hidden;margin-top:8px}.progress i{display:block;height:100%;background:var(--green);width:0}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}.tab{border:1px solid var(--line);background:#142236;color:var(--muted);padding:10px 4px;border-radius:10px;font:inherit;font-size:12px}.tab.active{background:#1b493e;border-color:#31866b;color:#eafff6}.view{display:none}.view.active{display:block}.item{display:flex;gap:10px;align-items:center;border-bottom:1px solid #26384d;padding:12px 0}.item:last-child{border:0}.ico{width:44px;height:44px;border-radius:12px;background:#20354b;display:grid;place-items:center;font-size:24px;flex-shrink:0}.miner-photo{width:92px;height:72px;object-fit:contain;background:#f4f6f8;border-radius:10px;padding:4px;flex-shrink:0}.miner-photo.photo-fallback{background:#e8edf2}.market-hero{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;background:linear-gradient(135deg,#183d42,#14263a);border:1px solid #32665d;border-radius:13px;padding:13px}.market-price{font-size:25px;font-weight:900;direction:ltr;text-align:right}.market-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.market-mini{background:#0d1928;border:1px solid #2b3d54;border-radius:10px;padding:9px}.market-mini small{display:block;color:var(--muted);font-size:10px}.market-mini b{display:block;margin-top:5px;direction:ltr;text-align:right}.trade-row{display:flex;gap:8px;align-items:center;margin-top:9px}.trade-row input{min-width:0;width:100%;background:#0b1725;color:var(--text);border:1px solid #405974;border-radius:9px;padding:10px;font:inherit;direction:ltr}.chart{width:100%;height:130px;background:#0b1725;border:1px solid #2b3d54;border-radius:10px;margin-top:9px}.trade-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.btn.sell{background:#ff8585;color:#351010}.grow{flex:1;min-width:0}.grow b{display:block;margin-bottom:5px}.grow small{color:var(--muted);font-size:11px;line-height:1.7}.btn{border:0;border-radius:10px;padding:9px 11px;background:var(--green);color:#08251d;font-weight:800;font-family:inherit;font-size:12px;white-space:nowrap}.btn.secondary{background:#263b53;color:var(--text);border:1px solid #405974}.btn:disabled{opacity:.35}.country{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #26384d}.country:last-child{border:0}.badge{font-size:10px;color:var(--gold);background:#49381d;padding:4px 7px;border-radius:12px}.notice{background:#332b1b;border:1px solid #6b542b;color:#f5dba5;border-radius:12px;padding:10px;font-size:11px;line-height:1.8;margin-top:12px}.log{font-size:11px;color:var(--muted);line-height:1.9;max-height:120px;overflow:auto}.bottom{position:fixed;bottom:0;left:0;right:0;background:#0b1220ed;border-top:1px solid var(--line);padding:10px 14px;display:flex;justify-content:center;z-index:5}.bottom button{width:min(720px,100%);padding:12px}.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modal>div{max-width:420px;width:100%;background:#17263a;border:1px solid var(--line);border-radius:16px;padding:18px;line-height:1.9}.modal.show{display:flex}.tiny{font-size:10px;color:var(--muted)}.mini-card{background:#0d1928;border:1px solid #2b3d54;border-radius:10px;padding:10px;margin:8px 0}.mini-card b{display:block;margin-bottom:5px}.mini-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.mini-actions button{flex:1}
+</style></head>
+<body><main class="app">
+<div class="top"><div class="brand">CRYPTO <span>EMPIRE</span></div><div class="pill">نسخه ۰.۹ · توسعه حرفه‌ای شرکت</div></div>
+<div class="stats">
+ <div class="stat"><small>💵 کیف پول USDT بازی</small><strong class="gold" id="cash">$1,000.00</strong></div>
+ <div class="stat"><small>₿ بیت‌کوین شبیه‌سازی‌شده</small><strong class="blue" id="btc">0.00000000</strong></div>
+ <div class="stat"><small>⚡ مصرف برق</small><strong id="power">0 / 5 kW</strong></div>
+ <div class="stat"><small>📈 سود خالص در ساعت</small><strong id="profit" class="green">$0.00</strong></div>
+</div>
+<div class="section"><h2>🏭 فارم اصلی شما</h2><span class="sub" id="countryLabel">ایران · زمین رایگان</span></div>
+<div class="farm"><div class="farmhead"><b>مرکز استخراج شماره ۱</b><span class="badge">سطح ۱</span></div><div class="building">🏢</div><div class="slots" id="slots"><span class="slot">جایگاه خالی ۱</span><span class="slot">جایگاه خالی ۲</span></div><div class="sub" style="text-align:center;margin-top:9px" id="farmInfo">هنوز ماینری نصب نشده است</div><div class="progress"><i id="loadbar"></i></div></div>
+<div class="tabs"><button class="tab active" data-tab="shop">🛒 فروشگاه</button><button class="tab" data-tab="manage">⚙️ مدیریت</button><button class="tab" data-tab="world">🌍 جهان</button><button class="tab" data-tab="market">📊 بازار</button><button class="tab" data-tab="farms">🏭 فارم‌ها</button><button class="tab" data-tab="staff">👷 کارکنان</button><button class="tab" data-tab="finance">🏦 مالی</button><button class="tab" data-tab="missions">🏆 مأموریت</button><button class="tab" data-tab="rivals">⚔️ رقبا</button><button class="tab" data-tab="research">🧪 توسعه</button><button class="tab" data-tab="corporate">🏛️ هلدینگ</button></div>
+<section class="view active" id="shop"><div class="panel"><div class="section" style="margin-top:0"><h2>خرید ماینر</h2><span class="sub">قیمت‌ها به دلار بازی</span></div>
+<div class="notice" style="margin:0 0 8px">استخراج در نسخه ۰.۲ با ضریب پیشرفت ۴ برابر انجام می‌شود تا توسعه فارم سریع‌تر باشد. هزینه برق و تعمیرات حذف نشده‌اند. مدل‌ها از دستگاه‌های شناخته‌شده بازار الهام گرفته‌اند؛ قیمت و درآمد، اعداد تعادلی داخل بازی هستند.</div>
+<div id="minerCatalog"></div>
+<div class="section"><h2>⛏️ تجهیزات استخراج ارزهای دیگر</h2><span class="sub">تولید مستقل از BTC</span></div>
+<div id="altMiningShop"></div>
+<div class="notice">نکته واقع‌گرایی: اتریوم اصلی از سال ۲۰۲۲ استخراج‌پذیر نیست؛ در این بازی درآمد ETH از استیکینگ شبیه‌سازی می‌شود. استخراج لایت‌کوین و دوج‌کوین با دستگاه Scrypt انجام می‌شود و ETC با ریگ GPU استخراج می‌شود.</div>
+<div class="section"><h2>🧰 تجهیزات نصب‌شده فارم</h2></div><div id="altRigList"></div>
+<div class="tiny">ظرفیت برق اولیه فارم ۵ کیلووات است. برای شروع، Antminer S9j گزینه اقتصادی مناسبی است.</div></div></section>
+<section class="view" id="manage"><div class="panel"><div class="section" style="margin-top:0"><h2>مدیریت عملیات</h2><span class="sub">کنترل هزینه و نگهداری</span></div>
+<div class="item"><div class="ico">🔌</div><div class="grow"><b>ارتقای ظرفیت برق</b><small>افزایش ظرفیت به میزان 10 kW · هزینه برق همچنان محاسبه می‌شود.</small></div><button class="btn" onclick="upgradePower()">$350</button></div>
+<div class="item"><div class="ico">❄️</div><div class="grow"><b>سیستم خنک‌کننده</b><small>کاهش ریسک خرابی و بهبود پایداری فارم</small></div><button class="btn" onclick="upgradeCooling()">$300</button></div>
+<div class="item"><div class="ico">🧰</div><div class="grow"><b>تعمیر و سرویس همه ماینرها</b><small>بازیابی سلامت دستگاه‌ها</small></div><button class="btn secondary" onclick="repair()">$50</button></div>
+<div class="item"><div class="ico">📦</div><div class="grow"><b>ظرفیت جایگاه فارم</b><small id="slotsText">۲ جایگاه نصب دستگاه</small></div><button class="btn" onclick="upgradeSlots()">$600</button></div>
+<div class="notice">هزینه برق: ۰.۰۳ دلار به‌ازای هر کیلووات‌ساعت. قیمت BTC در محدوده ۱۵٬۰۰۰ تا ۱۲۵٬۰۰۰ دلار به‌صورت پویا تغییر می‌کند؛ قیمت بازار واقعی نیست.</div></div></section>
+<section class="view" id="world"><div class="panel"><div class="section" style="margin-top:0"><h2>🌍 نقشه جهانی شرکت‌ها</h2><span class="sub">انتخاب محل فارم بعدی</span></div><div class="notice" style="margin:0 0 8px">زمین اول رایگان است. برای توسعه بین‌المللی باید سرمایه کافی داشته باشید. مزیت هر کشور در هزینه برق و هزینه زمین بازی شبیه‌سازی شده است.</div><div id="countries"></div></div></section>
+<section class="view" id="market"><div class="panel"><div class="section" style="margin-top:0"><h2>بازار ارز دیجیتال</h2><span class="badge">قیمت آزمایشی</span></div><div class="market-hero"><div><div class="sub">قیمت لحظه‌ای شبیه‌سازی‌شده BTC</div><div class="market-price" id="marketPrice">$60,000</div><div id="priceChange" class="green" style="font-size:12px;margin-top:5px">+0.00%</div></div><div style="font-size:38px">₿</div></div>
+<div class="market-grid"><div class="market-mini"><small>موجودی کیف پول USDT</small><b class="gold" id="marketUsdt">$1,000.00</b></div><div class="market-mini"><small>ارزش کل BTC شما</small><b class="blue" id="btcValue">$0.00</b></div></div>
+<canvas class="chart" id="priceChart" width="640" height="260"></canvas>
+<div class="tiny" style="margin-top:6px">دامنه قیمت: ۱۵٬۰۰۰ تا ۱۲۵٬۰۰۰ USDT · هر ۱ دقیقه واقعی برابر ۱ ساعت بازی است؛ قیمت بازار هر ۵ ثانیه تغییر می‌کند. بازار بازی واقعی نیست.</div>
+<div class="section"><h2>معامله ارز انتخاب‌شده با USDT</h2><span class="sub">خرید و فروش در بازار بازی</span></div>
+<div class="trade-row"><input id="tradeAmount" type="number" min="1" step="1" value="100" placeholder="مبلغ معادل USDT برای خرید یا فروش"><span class="tiny">USDT</span></div>
+<div class="trade-actions"><button class="btn" onclick="buyBTC()">خرید</button><button class="btn sell" onclick="sellBTCAmount()">فروش</button></div>
+<div class="item"><div class="ico">₿</div><div class="grow"><b>موجودی BTC</b><small id="walletBtc">0.00000000 BTC</small></div><b class="blue" id="walletBtcValue">$0.00</b></div><div class="item"><div class="ico">◆</div><div class="grow"><b>Ethereum (ETH)</b><small>در نسخه بعدی به استخراج و بازار اضافه می‌شود.</small></div><b class="blue">بعداً</b></div><div class="section"><h2>فروش BTC استخراج‌شده</h2><span class="sub">تبدیل به دلار بازی</span></div><div class="item"><div class="grow"><b id="sellable">موجودی: 0 BTC</b><small>فروش کل موجودی به نرخ فرضی بازی</small></div><button class="btn" onclick="sellBTC()">فروش موجودی</button></div><div class="notice">USDT و BTC در این نسخه دارایی مجازی داخل بازی هستند؛ خرید، فروش و برداشت واقعی یا اتصال به کیف پول بلاک‌چین انجام نمی‌شود.</div></div></section>
+<section class="view" id="farms"><div class="panel"><div class="section" style="margin-top:0"><h2>🏭 مدیریت فارم‌های جهانی</h2><span class="sub">هم‌زمان و مستقل</span></div><div id="farmList"></div><div class="notice">هر فارم برق، خنک‌کننده، ظرفیت، کارکنان و درآمد مستقل دارد. انتخاب فارم، فروشگاه و مدیریت را به همان فارم متصل می‌کند.</div></div></section>
+<section class="view" id="staff"><div class="panel"><div class="section" style="margin-top:0"><h2>👷 استخدام و مدیریت کارکنان</h2></div><div id="staffInfo"></div><div class="item"><div class="ico">👨‍💼</div><div class="grow"><b>استخدام مدیر فارم</b><small>حقوق روزانه $18 · کاهش هزینه‌های عملیاتی و افزایش بهره‌وری</small></div><button class="btn" onclick="hireStaff('manager')">استخدام</button></div><div class="item"><div class="ico">🧰</div><div class="grow"><b>استخدام تکنسین تعمیرات</b><small>حقوق روزانه $12 · تعمیر خودکار و کاهش خرابی</small></div><button class="btn" onclick="hireStaff('tech')">استخدام</button></div></div></section>
+<section class="view" id="finance"><div class="panel"><div class="section" style="margin-top:0"><h2>🏦 بانک و امور مالی</h2></div><div id="financeInfo"></div><div class="trade-row"><input id="loanAmount" type="number" min="100" step="100" value="1000"><button class="btn" onclick="takeLoan()">دریافت وام</button></div><div class="tiny">نرخ بهره روزانه ۰.۱۵٪ · سقف وام براساس اعتبار شرکت</div><div class="trade-row"><input id="repayAmount" type="number" min="1" step="50" value="250"><button class="btn secondary" onclick="repayLoan()">بازپرداخت بدهی</button></div><button class="btn sell" style="width:100%;margin-top:12px" onclick="declareBankruptcy()">اعلام ورشکستگی و بازسازی شرکت</button><div class="notice">وام، بهره و حقوق کارکنان از موجودی نقدی کم می‌شوند. اگر نقدینگی منفی شود و بدهی سررسیدشده پرداخت نشود، شرکت وارد وضعیت بحران می‌شود.</div></div></section>
+<section class="view" id="missions"><div class="panel"><div class="section" style="margin-top:0"><h2>🏆 مأموریت‌ها و دستاوردها</h2></div><div id="missionList"></div></div></section>
+<section class="view" id="rivals"><div class="panel"><div class="section" style="margin-top:0"><h2>⚔️ رقابت جهانی شرکت‌ها</h2><span class="sub">سهم استخراج و رتبه جهانی</span></div><div id="rivalList"></div><div class="notice">رقبا به‌مرور توسعه می‌یابند. سهم استخراج شما بر اساس قدرت فعال فارم‌ها و سلامت ماینرها محاسبه می‌شود.</div></div></section>
+
+<section class="view" id="corporate">
+ <div class="panel">
+  <div class="section" style="margin-top:0"><h2>🏛️ دفتر مرکزی و ارزش شرکت</h2><span class="sub">نسخه 1.0 · توسعه امپراتوری</span></div>
+  <div id="corpSummary" class="market-grid"></div>
+  <div class="notice">بازار سهام و سرمایه‌گذاران در این نسخه کاملاً شبیه‌سازی‌شده و با پول داخل بازی هستند؛ هیچ معامله یا سرمایه‌گذاری واقعی انجام نمی‌شود.</div>
+ </div>
+ <div class="panel" style="margin-top:10px">
+  <div class="section" style="margin-top:0"><h2>📈 بورس سهام شرکت شما</h2><span class="sub">قیمت سهم براساس ارزش دارایی‌ها</span></div>
+  <div id="stockInfo"></div>
+  <div class="mini-actions"><button class="btn" onclick="listCompanyV10()">عرضه اولیه ۱۰٪ سهام</button><button class="btn secondary" onclick="sellInvestorStakeV10(5)">جذب سرمایه‌گذار · ۵٪</button></div>
+  <div class="tiny">حداکثر ۴۰٪ سهام قابل واگذاری است. فروش سهام، سرمایه نقدی ایجاد می‌کند اما سهم مالکیت شما را کاهش می‌دهد.</div>
+ </div>
+ <div class="panel" style="margin-top:10px">
+  <div class="section" style="margin-top:0"><h2>🤝 تملک شرکت‌های رقیب</h2><span class="sub">خرید رقبا و ادغام قدرت استخراج</span></div>
+  <div id="acquisitionList"></div>
+ </div>
+ <div class="panel" style="margin-top:10px">
+  <div class="section" style="margin-top:0"><h2>🌐 سرمایه‌گذاری و توسعه بین‌المللی</h2></div>
+  <div id="globalInvestment"></div>
+ </div>
+</section>
+<div class="section"><h2>📋 گزارش فعالیت</h2><button class="btn secondary" onclick="resetGame()">شروع مجدد</button></div><div class="panel log" id="log">شرکت شما تأسیس شد. سرمایه اولیه: ۱۰۰۰ دلار. زمین رایگان در اختیار شماست.</div>
+<div class="tiny" style="text-align:center;margin-top:14px">ذخیره خودکار روی همین دستگاه · درآمد فقط هنگام باز بودن بازی محاسبه می‌شود · نسخه 1.0 · نسخه آزمایشی آفلاین</div>
+
+<section class="view" id="research">
+ <div class="panel">
+  <div class="section" style="margin-top:0"><h2>🧪 مرکز تحقیق و توسعه</h2><span class="sub">ارتقاهای دائمی شرکت</span></div>
+  <div class="notice" style="margin:0 0 10px">تحقیق‌ها روی تمام فارم‌ها اثر می‌گذارند. هر شاخه حداکثر ۳ سطح دارد و پس از خرید ذخیره می‌شود.</div>
+  <div id="researchList"></div>
+ </div>
+ <div class="panel" style="margin-top:10px">
+  <div class="section" style="margin-top:0"><h2>📑 قراردادهای استخراج</h2><span class="sub">هر بار یک قرارداد فعال</span></div>
+  <div id="contractActive"></div><div id="contractList"></div>
+ </div>
+ <div class="panel" style="margin-top:10px">
+  <div class="section" style="margin-top:0"><h2>🛡️ بیمه تجهیزات</h2><span class="sub">کاهش ریسک خرابی</span></div>
+  <div id="insuranceInfo"></div>
+  <div class="mini-actions"><button class="btn" onclick="toggleInsuranceV09()" id="insuranceBtn">فعال‌سازی بیمه</button></div>
+  <div class="tiny">حق بیمه روزانه بازی: ۲۵ دلار. در صورت فعال بودن، بخشی از هزینه سرویس و تعمیرات جبران می‌شود.</div>
+ </div>
+</section>
+</main><div class="bottom"><button class="btn" onclick="collectInfo()">⏱️ وضعیت استخراج و تسویه درآمد</button></div>
+<div class="modal" id="modal"><div><h3 id="modalTitle">پیام</h3><p id="modalText"></p><button class="btn" onclick="closeModal()">متوجه شدم</button></div></div>
+<script>
+const defaults={cash:1000,btc:0,mines:[],power:5,cooling:false,slots:2,country:'ایران',last:Date.now(),logs:['شرکت شما تأسیس شد. سرمایه اولیه: ۱۰۰۰ دلار. زمین رایگان در اختیار شماست.'],health:100};let s;
+function load(){try{s=JSON.parse(localStorage.getItem('cryptoEmpireSave'))||structuredClone(defaults)}catch(e){s={...defaults}};if(!s.logs)s.logs=[...defaults.logs];}
+function save(){s.last=Date.now();s.marketPrice=price;s.priceHistory=priceHistory;s.gameDay=gameDay;localStorage.setItem('cryptoEmpireSave',JSON.stringify(s));}
+const defs={
+ s9j:{name:'Antminer S9j',cost:300,th:14.5,kw:1.35,btc:14.5*.04/60000,icon:'🖥️',era:'اقتصادی'},
+ s9:{name:'Antminer S9',cost:280,th:13.5,kw:1.323,btc:13.5*.04/60000,icon:'🖥️',era:'اقتصادی'},
+ s17:{name:'Antminer S17',cost:850,th:56,kw:2.52,btc:56*.04/60000,icon:'💻',era:'میان‌رده'},
+ s17pro:{name:'Antminer S17 Pro',cost:1050,th:53,kw:2.09,btc:53*.04/60000,icon:'💻',era:'میان‌رده'},
+ s19:{name:'Antminer S19',cost:1600,th:95,kw:3.25,btc:95*.04/60000,icon:'🚀',era:'حرفه‌ای'},
+ s19pro:{name:'Antminer S19 Pro',cost:2200,th:110,kw:3.25,btc:110*.04/60000,icon:'🚀',era:'حرفه‌ای'},
+ s19jpro:{name:'Antminer S19j Pro',cost:2000,th:100,kw:3.05,btc:100*.04/60000,icon:'🚀',era:'حرفه‌ای'},
+ s21:{name:'Antminer S21',cost:4800,th:200,kw:3.5,btc:200*.04/60000,icon:'⚡',era:'نسل جدید'},
+ m30s:{name:'Whatsminer M30S++',cost:2300,th:112,kw:3.472,btc:112*.04/60000,icon:'💠',era:'حرفه‌ای'},
+ m50s:{name:'Whatsminer M50S',cost:2800,th:126,kw:3.276,btc:126*.04/60000,icon:'💠',era:'نسل جدید'},
+ m60s:{name:'Whatsminer M60S',cost:4500,th:186,kw:3.441,btc:186*.04/60000,icon:'💠',era:'نسل جدید'},
+ avalon1246:{name:'AvalonMiner 1246',cost:1500,th:90,kw:3.42,btc:90*.04/60000,icon:'🔷',era:'حرفه‌ای'},
+ // سازگاری با ذخیره‌های نسخه ۰.۱
+ basic:{name:'E-100 قدیمی',cost:500,th:100,kw:3,btc:100*.04/60000,icon:'🖥️',era:'قدیمی'},
+ pro:{name:'P-200 قدیمی',cost:2500,th:200,kw:3.5,btc:200*.04/60000,icon:'💻',era:'قدیمی'},
+ ultra:{name:'X-500 قدیمی',cost:10000,th:500,kw:6,btc:500*.04/60000,icon:'🚀',era:'قدیمی'}
+};
+// عکس‌های واقعی دستگاه‌ها: تصاویر آرشیو Bitcoin Mining Museum و سازنده Canaan
+// برای مدل‌های هم‌خانواده، عکس همان بدنه واقعی استفاده شده است.
+const minerPhotos={
+ s9j:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/34.png',
+ s9:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/34.png',
+ s17:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/21.png',
+ s17pro:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/21.png',
+ s19:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/17.png',
+ s19pro:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/17.png',
+ s19jpro:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/17.png',
+ s21:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/Antminer-S21-Right.png',
+ m30s:'https://bitcoinminingmuseum.com/img/miners-thumbs/microbt/MicroBT-Whatsminer-M30S-Left.png',
+ m50s:'https://bitcoinminingmuseum.com/img/miners-thumbs/microbt/MicroBT-Whatsminer-M50S-Left.png',
+ m60s:'https://bitcoinminingmuseum.com/img/miners-thumbs/microbt/MicroBT-Whatsminer-M60S-Left.png',
+ avalon1246:'https://static.canaan.io/uploads/photo/WX20200921-194019.png'
+};
+const minerFallback={
+ bitmain:'https://bitcoinminingmuseum.com/img/miners-thumbs/bitmain/17.png',
+ microbt:'https://bitcoinminingmuseum.com/img/miners-thumbs/microbt/MicroBT-Whatsminer-M60S-Left.png',
+ avalon:'https://static.canaan.io/uploads/photo/WX20200921-194019.png'
+};
+const MINING_SPEED=4;
+const GAME_TIME_SCALE=60; // هر ۱ دقیقه واقعی برابر ۱ ساعت بازی
+function renderCatalog(){const el=document.getElementById('minerCatalog');if(!el)return;el.innerHTML=Object.entries(defs).filter(([id])=>!['basic','pro','ultra'].includes(id)).map(([id,d])=>{const family=id.startsWith('m')?'microbt':id.startsWith('avalon')?'avalon':'bitmain';const src=minerPhotos[id]||minerFallback[family];return `<div class="item"><img class="miner-photo" src="${src}" alt="عکس ${d.name}" loading="lazy" onerror="this.onerror=null;this.src='${minerFallback[family]}';this.classList.add('photo-fallback')"><div class="grow"><b>${d.name} <span class="badge">${d.era}</span></b><small>قدرت: ${d.th} TH/s · برق: ${d.kw} kW<br>درآمد ناخالص بازی: $${fmt(d.th*.04*MINING_SPEED,2)} در ساعت قبل از برق</small></div><button class="btn" onclick="buyMiner('${id}')">$${fmt(d.cost,0)} خرید</button></div>`}).join('')}
+const places=[{name:'ایران',cost:0,electric:.03,land:0},{name:'آلمان',cost:2500,electric:.18,land:1800},{name:'ایسلند',cost:3500,electric:.07,land:2500},{name:'کانادا',cost:3000,electric:.10,land:2200},{name:'قزاقستان',cost:1800,electric:.09,land:1300},{name:'امارات',cost:5000,electric:.14,land:4000}];
+let price=60000, previousPrice=60000, priceHistory=[60000], gameDay=0;
+function marketStep(){previousPrice=price;const volatility=(Math.random()-.49)*0.035;const meanPull=(70000-price)/70000*0.003;const shock=Math.random()<0.035?(Math.random()-.5)*0.10:0;price=Math.max(15000,Math.min(125000,price*(1+volatility+meanPull+shock)));priceHistory.push(price);if(priceHistory.length>60)priceHistory.shift();gameDay++;renderMarket();}
+function renderMarket(){const p=document.getElementById('marketPrice');if(!p)return;p.textContent='$'+fmt(price,0);const change=(price/previousPrice-1)*100;const ce=document.getElementById('priceChange');ce.textContent=(change>=0?'+':'')+fmt(change,2)+'%';ce.className=change>=0?'green':'red';document.getElementById('marketUsdt').textContent='$'+fmt(s.cash);document.getElementById('btcValue').textContent='$'+fmt(s.btc*price);document.getElementById('walletBtc').textContent=s.btc.toFixed(8)+' BTC';document.getElementById('walletBtcValue').textContent='$'+fmt(s.btc*price);drawChart();}
+function drawChart(){const c=document.getElementById('priceChart');if(!c)return;const ctx=c.getContext('2d'),w=c.width,h=c.height;ctx.clearRect(0,0,w,h);ctx.strokeStyle='#26394d';ctx.lineWidth=1;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(0,h*i/4);ctx.lineTo(w,h*i/4);ctx.stroke()}const min=15000,max=125000;ctx.beginPath();priceHistory.forEach((v,i)=>{const x=i/(Math.max(1,priceHistory.length-1))*w,y=h-((v-min)/(max-min))*h;if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.strokeStyle=priceHistory[priceHistory.length-1]>=priceHistory[0]?'#39d49a':'#ff7474';ctx.lineWidth=4;ctx.stroke();}
+function buyBTC(){const amount=Number(document.getElementById('tradeAmount').value);if(!Number.isFinite(amount)||amount<=0)return notify('مقدار نامعتبر','مقدار USDT را وارد کنید.');if(amount>s.cash)return notify('موجودی کافی نیست','USDT کافی برای این خرید ندارید.');const fee=amount*.001;const received=(amount-fee)/price;s.cash-=amount;s.btc+=received;log('خرید '+received.toFixed(8)+' BTC با '+fmt(amount)+' USDT (کارمزد ۰.۱٪)');render();notify('خرید انجام شد','مقدار '+received.toFixed(8)+' BTC به کیف پول بازی اضافه شد.');}
+function sellBTCAmount(){const amount=Number(document.getElementById('tradeAmount').value)/price;if(!Number.isFinite(amount)||amount<=0)return notify('مقدار نامعتبر','مقدار USDT معادل فروش را وارد کنید.');if(amount>s.btc)return notify('موجودی BTC کافی نیست','BTC کافی برای این فروش ندارید.');const gross=amount*price,received=gross*.999;s.btc-=amount;s.cash+=received;log('فروش '+amount.toFixed(8)+' BTC و دریافت '+fmt(received)+' USDT');render();notify('فروش انجام شد',''+fmt(received)+' USDT به کیف پول بازی اضافه شد.');}
+function fmt(n,d=2){return Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}function notify(t,m){document.getElementById('modalTitle').textContent=t;document.getElementById('modalText').textContent=m;document.getElementById('modal').classList.add('show')}function closeModal(){document.getElementById('modal').classList.remove('show')}function log(t){s.logs.unshift(new Date().toLocaleTimeString('fa-IR')+' — '+t);s.logs=s.logs.slice(0,20)}
+function powerUsed(){return s.mines.reduce((a,m)=>a+defs[m.type].kw,0)}function hasPower(){return powerUsed()<=s.power}function grossBTC(){return hasPower()?s.mines.reduce((a,m)=>a+defs[m.type].btc*(m.health/100)*MINING_SPEED,0):0}function electricPerHour(){return powerUsed()*({ 'ایران':.03,'آلمان':.18,'ایسلند':.07,'کانادا':.10,'قزاقستان':.09,'امارات':.14}[s.country]||.08)}function netPerHour(){return grossBTC()*price-electricPerHour()}
+function buyMiner(type){let d=defs[type];if(s.cash<d.cost)return notify('سرمایه کافی نیست','برای خرید این ماینر به دلار بیشتری نیاز دارید.');if(s.mines.length>=s.slots)return notify('جایگاه پر است','ابتدا ظرفیت فارم را ارتقا دهید.');if(powerUsed()+d.kw>s.power)return notify('برق کافی نیست','ابتدا ظرفیت برق را ارتقا دهید.');s.cash-=d.cost;s.mines.push({type,health:100});log('خرید ماینر '+d.name+' به قیمت $'+d.cost);render();}
+function upgradePower(){let cost=350+Math.max(0,s.powerLevel-1)*450;if(s.cash<cost)return notify('موجودی ناکافی','هزینه ارتقای برق $'+cost+' است.');s.cash-=cost;s.powerLevel++;s.power+=10;log('زیرساخت برق ارتقا یافت؛ ظرفیت +۱۰ کیلووات و پایداری بیشتر.');render()}
+function upgradeCooling(){let cost=300+s.coolingLevel*450;if(s.cash<cost)return notify('موجودی ناکافی','هزینه ارتقای خنک‌کننده $'+cost+' است.');s.cash-=cost;s.coolingLevel++;s.cooling=s.coolingLevel>0;log('خنک‌کننده به سطح '+s.coolingLevel+' ارتقا یافت؛ مصرف و خرابی کمتر شد.');render()}
+function repair(){if(s.cash<50)return notify('موجودی ناکافی','۵۰ دلار برای سرویس لازم است.');s.cash-=50;s.mines.forEach(m=>m.health=100);log('تمام ماینرها سرویس شدند.');render()}
+function upgradeSlots(){if(s.cash<600)return notify('موجودی ناکافی','۶۰۰ دلار لازم است.');s.cash-=600;s.slots+=2;log('دو جایگاه جدید به فارم اضافه شد.');render()}
+function sellBTC(){if(s.btc<=0)return notify('موجودی صفر','هنوز BTC استخراج نکرده‌اید.');let amount=s.btc,usd=amount*price*.999;s.btc=0;s.cash+=usd;log('فروش '+amount.toFixed(8)+' BTC به مبلغ $'+fmt(usd));render();notify('فروش انجام شد','مبلغ '+fmt(usd)+' USDT به موجودی مجازی اضافه شد.')}
+function buyCountry(name){let p=places.find(x=>x.name===name);if(!p)return;if(s.farms.some(f=>f.country===name))return notify('فارم موجود است','در این کشور از قبل فارم دارید.');let cost=p.cost+p.land;if(s.cash<cost)return notify('سرمایه کافی نیست','برای ساخت فارم به $'+cost+' نیاز دارید.');s.cash-=cost;let f=createFarm(name);s.farms.push(f);s.activeFarm=f.id;log('فارم مستقل جدید در '+name+' ساخته شد.');render();notify('توسعه جهانی','فارم جدید در '+name+' ساخته شد؛ اکنون هم‌زمان با سایر فارم‌ها استخراج می‌کند.')}
+function collectInfo(){let net=netPerHour();notify('وضعیت استخراج',`قدرت کل: ${s.mines.reduce((a,m)=>a+defs[m.type].th,0)} TH/s\nدرآمد ناخالص: $${fmt(grossBTC()*price,4)} در ساعت\nهزینه برق: $${fmt(electricPerHour(),4)} در ساعت\nسود خالص: $${fmt(net,4)} در ساعت\nوضعیت برق: ${hasPower()?'عادی':'کمبود برق؛ استخراج متوقف است'}`)}
+function resetGame(){if(!confirm('تمام پیشرفت این بازی پاک شود؟'))return;localStorage.removeItem('cryptoEmpireSave');s=JSON.parse(JSON.stringify(defaults));log('بازی از ابتدا شروع شد.');render()}
+function render(){document.getElementById('cash').textContent='$'+fmt(s.cash);document.getElementById('btc').textContent=s.btc.toFixed(8);document.getElementById('power').textContent=fmt(powerUsed(),1)+' / '+s.power+' kW';let n=netPerHour();let pe=document.getElementById('profit');pe.textContent=(n>=0?'+$':'-$')+fmt(Math.abs(n),4);pe.className=n>=0?'green':'red';document.getElementById('countryLabel').textContent=s.country+' · '+(s.country==='ایران'?'زمین رایگان':'فارم توسعه‌یافته');document.getElementById('slots').innerHTML=Array.from({length:s.slots},(_,i)=>{if(!s.mines[i])return `<span class="slot">جایگاه خالی ${i+1}</span>`;const m=s.mines[i],d=defs[m.type],family=m.type.startsWith('m')?'microbt':m.type.startsWith('avalon')?'avalon':'bitmain',src=minerPhotos[m.type]||minerFallback[family];return `<span class="slot"><img class="slot-photo" src="${src}" alt="${d.name}" onerror="this.onerror=null;this.src='${minerFallback[family]}'"><span>${d.name}<br>${Math.round(m.health)}%</span></span>`}).join('');document.getElementById('farmInfo').textContent=s.mines.length+' ماینر نصب‌شده · '+s.mines.reduce((a,m)=>a+defs[m.type].th,0)+' TH/s';document.getElementById('loadbar').style.width=Math.min(100,powerUsed()/s.power*100)+'%';document.getElementById('slotsText').textContent=s.slots+' جایگاه نصب دستگاه';document.getElementById('log').innerHTML=s.logs.map(x=>'• '+x).join('<br>');renderMarket();document.getElementById('countries').innerHTML=places.map(p=>`<div class="country"><div><b>${p.name}</b><div class="tiny">برق: $${p.electric}/kWh · هزینه ورود: $${p.cost+p.land}</div></div>${p.name===s.country?'<span class="badge">موقعیت فعلی</span>':`<button class="btn secondary" onclick="buyCountry('${p.name}')">راه‌اندازی فارم</button>`}</div>`).join('');save()}
+function tick(){let now=Date.now(),elapsed=Math.min((now-s.last)/1000,10);if(elapsed>0){if(hasPower()){s.btc+=grossBTC()*elapsed/3600;s.cash-=electricPerHour()*elapsed/3600;s.mines.forEach(m=>{m.health=Math.max(0,m.health-(s.cooling?.00008:.00025)*elapsed/60)})}else{s.cash-=0}if(s.cash<0)s.cash=0;s.last=now;save();render()}}
+
+// ===== CRYPTO EMPIRE v0.6: multi-farm simulation and management systems =====
+function createFarm(country){let p=places.find(x=>x.name===country)||places[0];return {id:'F'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:'مرکز استخراج '+((s.farms||[]).length+1),country,mines:[],power:5,powerLevel:1,cooling:false,coolingLevel:0,slots:2,staff:{manager:0,tech:0},created:gameDay};}
+function activeFarm(){return s.farms.find(f=>f.id===s.activeFarm)||s.farms[0];}
+function initV06(){
+ if(!Array.isArray(s.farms)||!s.farms.length){let f=createFarm(s.country||'ایران');f.mines=(s.mines||[]).map(m=>({type:defs[m.type]?m.type:'s9j',health:m.health??100}));f.power=s.power||5;f.coolingLevel=s.cooling?1:0;f.cooling=!!s.cooling;f.slots=s.slots||2;s.farms=[f];s.activeFarm=f.id;}
+ s.farms.forEach(f=>{f.mines=(f.mines||[]).map(m=>({type:defs[m.type]?m.type:'s9j',health:m.health??100}));f.powerLevel=f.powerLevel||1;f.coolingLevel=f.coolingLevel??(f.cooling?1:0);f.staff=f.staff||{manager:0,tech:0};f.slots=f.slots||2;});
+ s.activeFarm=s.activeFarm||s.farms[0].id;s.loan=s.loan||0;s.interest=s.interest||0;s.credit=s.credit??100;s.dayCounter=s.dayCounter||0;s.achievements=s.achievements||[];s.missions=s.missions||{};s.rivals=s.rivals||[{name:'NORTH HASH',power:520,capital:18000},{name:'BLOCK TITANS',power:760,capital:26000},{name:'SILK MINING',power:340,capital:12000}];s.insolvencyHours=s.insolvencyHours||0;
+ for(const k of ['mines','power','cooling','slots','country','powerLevel','coolingLevel']){try{Object.defineProperty(s,k,{configurable:true,enumerable:true,get(){let f=activeFarm();return f?f[k]:defaults[k]},set(v){let f=activeFarm();if(f)f[k]=v;}})}catch(e){}}
+}
+function allPower(){return s.farms.reduce((a,f)=>a+f.mines.reduce((b,m)=>b+defs[m.type].th,0),0)}
+function farmStats(f){let minerKw=f.mines.reduce((a,m)=>a+defs[m.type].kw,0),kw=minerKw+f.coolingLevel*.35,valid=kw<=f.power;let btc=valid?f.mines.reduce((a,m)=>a+defs[m.type].btc*(m.health/100)*(1+f.staff.manager*.04),0)*MINING_SPEED:0;let rate=(places.find(p=>p.name===f.country)||places[0]).electric*Math.max(.82,1-(f.powerLevel-1)*.025);let coolingFactor=Math.max(.35,1-f.coolingLevel*.18);let techFactor=Math.max(.35,1-f.staff.tech*.13);let wear= (f.coolingLevel?0.00025*coolingFactor:0.00025)*techFactor;return {kw,valid,btc,cost:kw*rate,net:btc*price-kw*rate,wear,rate};}
+function hireStaff(type){let f=activeFarm(),cost=type==='manager'?250:180;if(!f)return;if(s.cash<cost)return notify('سرمایه ناکافی','هزینه استخدام اولیه $'+cost+' است.');if(type==='manager'&&f.staff.manager>=3)return notify('ظرفیت تکمیل است','حداکثر ۳ مدیر در هر فارم.');if(type==='tech'&&f.staff.tech>=4)return notify('ظرفیت تکمیل است','حداکثر ۴ تکنسین در هر فارم.');s.cash-=cost;f.staff[type]++;log((type==='manager'?'مدیر':'تکنسین')+' جدید در '+f.country+' استخدام شد.');render();}
+function takeLoan(){let amount=Math.floor(Number(document.getElementById('loanAmount').value));let limit=Math.max(1000,s.credit*100);if(!Number.isFinite(amount)||amount<100)return notify('مبلغ نامعتبر','حداقل وام ۱۰۰ دلار است.');if(amount>limit)return notify('سقف اعتبار','سقف وام فعلی شما $'+fmt(limit,0)+' است.');s.cash+=amount;s.loan+=amount;s.credit=Math.max(10,s.credit-2);log('وام $'+fmt(amount,0)+' با بهره روزانه ۰.۱۵٪ دریافت شد.');render();}
+function repayLoan(){let amount=Math.min(Math.floor(Number(document.getElementById('repayAmount').value)),s.loan+s.interest);if(!Number.isFinite(amount)||amount<=0)return notify('مبلغ نامعتبر','مبلغ بازپرداخت را وارد کنید.');if(s.cash<amount)return notify('نقدینگی کافی نیست','برای بازپرداخت این مبلغ پول کافی ندارید.');s.cash-=amount;let interestPaid=Math.min(s.interest,amount);s.interest-=interestPaid;s.loan-=amount-interestPaid;s.credit=Math.min(100,s.credit+Math.ceil(amount/500));log('بازپرداخت بدهی به مبلغ $'+fmt(amount,0));render();}
+function declareBankruptcy(){if(!confirm('ورشکستگی شرکت ثبت شود؟ ۷۰٪ پول نقد و تمام وام‌ها حذف می‌شود؛ فارم‌ها و ماینرها باقی می‌مانند.'))return;s.cash=Math.max(250,s.cash*.3);s.loan=0;s.interest=0;s.credit=25;s.rivals.forEach(r=>r.power*=1.08);log('شرکت ورشکسته شد و با سرمایه محدود بازسازی شد.');render();notify('بازسازی شرکت','بدهی‌ها پاک شدند اما اعتبار بانکی کاهش یافت و بخشی از سرمایه از دست رفت.');}
+function renderV06(){
+ const fl=document.getElementById('farmList');if(fl)fl.innerHTML=s.farms.map(f=>{let st=farmStats(f),active=f.id===s.activeFarm;return `<div class="mini-card"><b>${f.name} · ${f.country} ${active?'⭐ فارم انتخاب‌شده':''}</b><div class="tiny">${f.mines.length} ماینر · ${f.mines.reduce((a,m)=>a+defs[m.type].th,0)} TH/s · برق ${fmt(st.kw,1)}/${f.power} kW</div><div class="tiny">سود تخمینی ساعتی: <span class="${st.net>=0?'green':'red'}">$${fmt(st.net,3)}</span> · مدیر ${f.staff.manager} · تکنسین ${f.staff.tech}</div><div class="mini-actions"><button class="btn ${active?'':'secondary'}" onclick="selectFarm('${f.id}')">مدیریت این فارم</button></div></div>`}).join('');
+ const si=document.getElementById('staffInfo');if(si){let f=activeFarm();si.innerHTML=`<div class="mini-card"><b>کارکنان ${f.country}</b>مدیر: ${f.staff.manager} · تکنسین: ${f.staff.tech}<br><span class="tiny">حقوق روزانه این فارم: $${f.staff.manager*18+f.staff.tech*12}</span></div>`;}
+ const fi=document.getElementById('financeInfo');if(fi)fi.innerHTML=`<div class="market-grid"><div class="market-mini"><small>اصل بدهی</small><b class="red">$${fmt(s.loan)}</b></div><div class="market-mini"><small>بهره انباشته</small><b class="red">$${fmt(s.interest)}</b></div><div class="market-mini"><small>اعتبار شرکت</small><b>${s.credit}/100</b></div><div class="market-mini"><small>حداکثر وام جدید</small><b>$${fmt(Math.max(1000,s.credit*100),0)}</b></div></div>`;
+ const missions=[['first_miner','اولین ماینر را نصب کن',s.farms.some(f=>f.mines.length>=1),150],['three_miners','مالک ۳ ماینر شو',s.farms.reduce((a,f)=>a+f.mines.length,0)>=3,400],['global_two','در دو کشور فارم بساز',s.farms.length>=2,800],['global_four','در چهار کشور فارم بساز',s.farms.length>=4,1800],['hire_team','در یک فارم مدیر و تکنسین استخدام کن',s.farms.some(f=>f.staff.manager&&f.staff.tech),350],['cooling','خنک‌کننده سطح ۲ بساز',s.farms.some(f=>f.coolingLevel>=2),500],['millionaire','به ۱۰٬۰۰۰ دلار نقدینگی برس',s.cash>=10000,1000],['btc','حداقل ۰.۰۱ BTC نگهداری کن',s.btc>=.01,600]];
+ const ml=document.getElementById('missionList');if(ml)ml.innerHTML=missions.map(([id,label,done,reward])=>{let claimed=s.achievements.includes(id);return `<div class="item"><div class="ico">${claimed?'🏅':done?'✅':'🎯'}</div><div class="grow"><b>${label}</b><small>پاداش: $${reward} ${claimed?'· دریافت شده':done?'· آماده دریافت':'· در حال انجام'}</small></div><button class="btn ${claimed?'secondary':''}" ${!done||claimed?'disabled':''} onclick="claimMission('${id}',${reward})">${claimed?'انجام شد':'دریافت'}</button></div>`}).join('');
+ const total=allPower(),rivalPower=s.rivals.reduce((a,r)=>a+r.power,0),share=total/(total+rivalPower||1)*100;const rl=document.getElementById('rivalList');if(rl)rl.innerHTML=`<div class="mini-card"><b>شرکت شما · رتبه ${total>=Math.max(...s.rivals.map(r=>r.power))?'۱ یا بالاتر':'در حال رقابت'}</b>قدرت کل: ${fmt(total,1)} TH/s · سهم شبیه‌سازی‌شده: ${fmt(share,1)}٪</div>`+s.rivals.map((r,i)=>`<div class="item"><div class="ico">${['🏢','🏭','🌐'][i%3]}</div><div class="grow"><b>${r.name}</b><small>قدرت: ${fmt(r.power,0)} TH/s · سرمایه: $${fmt(r.capital,0)}</small></div><span class="badge">رقیب ${i+1}</span></div>`).join('');
+}
+function selectFarm(id){if(!s.farms.some(f=>f.id===id))return;s.activeFarm=id;render();}
+function claimMission(id,reward){if(s.achievements.includes(id))return;s.achievements.push(id);s.cash+=reward;log('مأموریت تکمیل شد؛ پاداش $'+reward+' دریافت شد.');render();}
+function tickAllFarms(dt){let totalCost=0,totalBtc=0;for(const f of s.farms){let st=farmStats(f);if(st.valid){totalBtc+=st.btc*dt/3600;totalCost+=(st.cost+f.staff.manager*18/24+f.staff.tech*12/24)*dt/3600;f.mines.forEach(m=>{m.health=Math.max(0,Math.min(100,m.health-st.wear*dt/60+(f.staff.tech?f.staff.tech*.035*dt/60:0)));});}else{totalCost+=(f.staff.manager*18/24+f.staff.tech*12/24)*dt/3600;}}s.btc+=totalBtc;s.cash-=totalCost;s.dayCounter+=(dt/3600);while(s.dayCounter>=24){s.dayCounter-=24;s.interest+=s.loan*.0015;s.rivals.forEach(r=>{r.power*=1+(Math.random()*.008);r.capital+=Math.random()*180;});}if(s.cash<0){s.cash=0;s.credit=Math.max(0,s.credit-1);s.insolvencyHours+=dt/3600;}else{s.insolvencyHours=Math.max(0,s.insolvencyHours-dt/7200);}if(s.insolvencyHours>=72){s.insolvencyHours=0;s.cash=250;s.loan=0;s.interest=0;s.credit=10;log('ورشکستگی خودکار: بدهی‌ها تسویه اجباری و شرکت با حداقل سرمایه بازسازی شد.');notify('ورشکستگی خودکار','شرکت پس از سه روز بازی بدون توان پرداخت، بازسازی شد؛ اعتبار بانکی به ۱۰ کاهش یافت.');}}
+// Existing global actions now operate on the selected farm through the state accessors.
+resetGame=function(){if(!confirm('تمام پیشرفت این بازی پاک شود؟'))return;localStorage.removeItem('cryptoEmpireSave');location.reload();};
+const oldRender=render;render=function(){oldRender();renderV06();let f=activeFarm();let b=document.querySelector('[onclick="upgradePower()"]');if(b)b.textContent='$'+fmt(350+(f.powerLevel-1)*450,0)+' · +۱۰kW';let c=document.querySelector('[onclick="upgradeCooling()"]');if(c)c.textContent='ارتقا $'+fmt(300+f.coolingLevel*450,0)+' · سطح '+(f.coolingLevel+1);};
+
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))}));
+load();if(s.marketPrice)price=s.marketPrice;previousPrice=price;if(Array.isArray(s.priceHistory)&&s.priceHistory.length)priceHistory=s.priceHistory;if(s.gameDay)gameDay=s.gameDay;s.mines=s.mines.map(m=>({type:defs[m.type]?m.type:'s9j',health:m.health??100}));initV06();s.last=Date.now();renderCatalog();render();setInterval(()=>{marketStep();let now=Date.now(),dt=Math.min((now-s.last)/1000,60)*GAME_TIME_SCALE;if(dt>0){tickAllFarms(dt);s.last=now;render()}},5000);
+
+
+// ===== CRYPTO EMPIRE v0.7: restored miner resale + multi-asset market =====
+const V07_COINS={
+ BTC:{name:'Bitcoin',symbol:'BTC',icon:'₿',seed:60000,vol:.018},
+ ETH:{name:'Ethereum',symbol:'ETH',icon:'◆',seed:3200,vol:.022},
+ LTC:{name:'Litecoin',symbol:'LTC',icon:'Ł',seed:95,vol:.025},
+ DOGE:{name:'Dogecoin',symbol:'DOGE',icon:'Ð',seed:.18,vol:.035},
+ BCH:{name:'Bitcoin Cash',symbol:'BCH',icon:'Ƀ',seed:420,vol:.026},
+ SOL:{name:'Solana',symbol:'SOL',icon:'◎',seed:145,vol:.032},
+ XRP:{name:'XRP',symbol:'XRP',icon:'✕',seed:2.1,vol:.03}
+};
+let v07Selected='BTC',v07Range='live',v07Prices={},v07History={};
+function initMarketV07(){
+ s.wallets=s.wallets||{}; s.wallets.BTC=Number(s.wallets.BTC??s.btc??0);
+ for(const [sym,c] of Object.entries(V07_COINS)){v07Prices[sym]=Number(s.coinPrices?.[sym]|| (sym==='BTC'?price:c.seed));v07History[sym]=Array.isArray(s.coinHistory?.[sym])?s.coinHistory[sym]:[v07Prices[sym]];s.wallets[sym]=Number(s.wallets[sym]||0)}
+ const chart=document.getElementById('priceChart');
+ if(chart){chart.insertAdjacentHTML('beforebegin',`<div class="trade-row" style="margin-top:12px"><select id="v07Coin" style="flex:1;background:#0b1725;color:#eef5ff;border:1px solid #405974;border-radius:9px;padding:10px;font:inherit" onchange="selectCoin(this.value)">${Object.entries(V07_COINS).map(([k,c])=>`<option value="${k}">${c.icon} ${c.name} (${k})</option>`).join('')}</select></div><div class="trade-actions" style="grid-template-columns:repeat(3,1fr)"><button class="btn" id="rangeLive" onclick="setChartRange('live')">زنده</button><button class="btn secondary" id="rangeHour" onclick="setChartRange('hour')">۱ ساعته</button><button class="btn secondary" id="rangeWeek" onclick="setChartRange('week')">هفتگی</button></div><div class="market-grid" id="v07CoinCards"></div>`)}
+ const dayLabel=document.getElementById('priceChange'); if(dayLabel)dayLabel.textContent='تغییر نسبت به آخرین به‌روزرسانی';
+ const note=document.querySelector('#market .tiny'); if(note)note.textContent='نمودار قیمت‌ها شبیه‌سازی‌شده است؛ زنده: آخرین دقیقه واقعی، ۱ ساعته: یک ساعت زمان بازی، هفتگی: هفت روز زمان بازی. بازار به قیمت واقعی متصل نیست.';
+ const oldCoinNote=[...document.querySelectorAll('#market .item')].find(x=>x.textContent.includes('در نسخه بعدی'));
+ if(oldCoinNote)oldCoinNote.remove();
+}
+function coinPrice(sym=v07Selected){return sym==='BTC'?price:v07Prices[sym]||V07_COINS[sym].seed}
+function selectCoin(sym){if(!V07_COINS[sym])return;v07Selected=sym;const sel=document.getElementById('v07Coin');if(sel)sel.value=sym;renderMarketV07()}
+function setChartRange(r){v07Range=r;renderMarketV07()}
+function coinBalance(sym){return sym==='BTC'?Number(s.btc||0):Number(s.wallets[sym]||0)}
+function setCoinBalance(sym,n){if(sym==='BTC'){s.btc=n;s.wallets.BTC=n}else s.wallets[sym]=n}
+function buySelectedCoin(){const amount=Number(document.getElementById('tradeAmount').value),sym=v07Selected,p=coinPrice(sym);if(!Number.isFinite(amount)||amount<=0)return notify('مقدار نامعتبر','مبلغ خرید را به USDT وارد کنید.');if(amount>s.cash)return notify('موجودی کافی نیست','USDT کافی برای خرید ندارید.');const qty=amount*.999/p;s.cash-=amount;setCoinBalance(sym,coinBalance(sym)+qty);log('خرید '+qty.toFixed(sym==='BTC'?8:5)+' '+sym+' با '+fmt(amount)+' USDT');render();notify('خرید انجام شد',qty.toFixed(sym==='BTC'?8:5)+' '+sym+' به کیف پول بازی اضافه شد.')}
+function sellSelectedCoin(){const amount=Number(document.getElementById('tradeAmount').value)/coinPrice(v07Selected),sym=v07Selected;if(!Number.isFinite(amount)||amount<=0)return notify('مقدار نامعتبر','مبلغ معادل فروش را وارد کنید.');if(amount>coinBalance(sym))return notify('موجودی کافی نیست','مقدار '+sym+' در کیف پول شما کافی نیست.');const received=amount*coinPrice(sym)*.999;setCoinBalance(sym,coinBalance(sym)-amount);s.cash+=received;log('فروش '+amount.toFixed(sym==='BTC'?8:5)+' '+sym+' و دریافت '+fmt(received)+' USDT');render();notify('فروش انجام شد',fmt(received)+' USDT دریافت شد.')}
+buyBTC=buySelectedCoin;sellBTCAmount=sellSelectedCoin;
+function renderMarketV07(){
+ const sym=v07Selected,c=V07_COINS[sym],p=coinPrice(sym),bal=coinBalance(sym),history=v07History[sym]||[p];
+ const title=document.querySelector('#market .market-hero .sub');if(title)title.textContent='قیمت شبیه‌سازی‌شده '+c.name+' ('+sym+')';
+ const mp=document.getElementById('marketPrice');if(mp)mp.textContent='$'+fmt(p,p<1?5:2);
+ const pc=document.getElementById('priceChange');if(pc){const prev=history.length>1?history[history.length-2]:p,chg=(p/prev-1)*100;pc.textContent=(chg>=0?'+':'')+fmt(chg,2)+'% · '+sym;pc.className=chg>=0?'green':'red'}
+ const us=document.getElementById('marketUsdt');if(us)us.textContent='$'+fmt(s.cash);
+ const bv=document.getElementById('btcValue');if(bv)bv.textContent='$'+fmt(bal*p);
+ const wb=document.getElementById('walletBtc');if(wb)wb.textContent=bal.toFixed(sym==='BTC'?8:5)+' '+sym;
+ const wv=document.getElementById('walletBtcValue');if(wv)wv.textContent='$'+fmt(bal*p);
+ const cards=document.getElementById('v07CoinCards');if(cards)cards.innerHTML=Object.entries(V07_COINS).map(([k,x])=>`<div class="market-mini" onclick="selectCoin('${k}')" style="cursor:pointer;border-color:${k===sym?'#39d49a':'#2b3d54'}"><small>${x.icon} ${k} · موجودی ${coinBalance(k).toFixed(k==='BTC'?6:3)}</small><b>$${fmt(coinPrice(k),coinPrice(k)<1?5:2)}</b></div>`).join('');
+ for(const [id,on] of [['rangeLive',v07Range==='live'],['rangeHour',v07Range==='hour'],['rangeWeek',v07Range==='week']]){const b=document.getElementById(id);if(b){b.classList.toggle('secondary',!on)}}
+ drawChartV07();
+}
+function drawChartV07(){const c=document.getElementById('priceChart');if(!c)return;const ctx=c.getContext('2d'),w=c.width,h=c.height,arr=v07History[v07Selected]||[coinPrice()];let count=v07Range==='live'?12:v07Range==='hour'?12:2016;let data=arr.slice(-count);if(data.length<2)data=[data[0]||coinPrice(),data[0]||coinPrice()];const min=Math.min(...data)*.985,max=Math.max(...data)*1.015,span=max-min||1;ctx.clearRect(0,0,w,h);ctx.strokeStyle='#26394d';ctx.lineWidth=1;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(0,h*i/4);ctx.lineTo(w,h*i/4);ctx.stroke()}ctx.beginPath();data.forEach((v,i)=>{const x=i/(data.length-1)*w,y=h-((v-min)/span)*(h-16)-8;i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.strokeStyle=data[data.length-1]>=data[0]?'#39d49a':'#ff7474';ctx.lineWidth=4;ctx.stroke()}
+function marketStepV07(){
+ for(const [sym,c] of Object.entries(V07_COINS)){let p=coinPrice(sym),change=(Math.random()-.49)*c.vol;const anchor=c.seed;change+=(anchor-p)/anchor*.001;let next=Math.max(anchor*.15,Math.min(anchor*2.1,p*(1+change)));if(sym==='BTC'){previousPrice=price;price=next}else v07Prices[sym]=next;v07History[sym].push(next);if(v07History[sym].length>3000)v07History[sym].splice(0,v07History[sym].length-3000)}
+ s.coinPrices={...v07Prices,BTC:price};s.coinHistory=v07History;
+}
+function sellMiner(index){const f=activeFarm();if(!f||!f.mines[index])return;const m=f.mines[index],d=defs[m.type],value=Math.round(d.cost*.7*(m.health/100));f.mines.splice(index,1);s.cash+=value;log('فروش '+d.name+' از فارم '+f.country+' به مبلغ $'+value+' (۷۰٪ قیمت پایه متناسب با سلامت)');render();notify('فروش ماینر انجام شد','$'+fmt(value,0)+' به کیف پول اضافه شد.')}
+const renderBeforeV07=render;render=function(){renderBeforeV07();const f=activeFarm(),slots=document.getElementById('slots');if(slots&&f){slots.innerHTML=Array.from({length:f.slots},(_,i)=>{const m=f.mines[i];if(!m)return `<span class="slot">جایگاه خالی ${i+1}</span>`;const d=defs[m.type],family=m.type.startsWith('m')?'microbt':m.type.startsWith('avalon')?'avalon':'bitmain',src=minerPhotos[m.type]||minerFallback[family],resale=Math.round(d.cost*.7*(m.health/100));return `<span class="slot" style="position:relative"><img class="slot-photo" src="${src}" alt="${d.name}" onerror="this.onerror=null;this.src='${minerFallback[family]}'"><span>${d.name}<br>${Math.round(m.health)}% · $${resale}</span><button class="btn sell" style="padding:5px 7px" onclick="sellMiner(${i})">فروش</button></span>`}).join('')}
+ renderMarketV07();};
+const oldSaveV07=save;save=function(){s.coinPrices={...v07Prices,BTC:price};s.coinHistory=v07History;oldSaveV07()};
+initMarketV07();
+marketStep=marketStepV07;
+renderMarket=renderMarketV07;
+
+// ===== V0.8: independent LTC/DOGE/ETC production + ETH staking =====
+const ALT_RIGS={
+ scrypt:{name:'Antminer L7 · دستگاه Scrypt',icon:'🟪',cost:4200,kw:3.4,ltc:0.00042,doge:18,kind:'asic',desc:'استخراج هم‌زمان LTC و DOGE'},
+ gpu:{name:'GPU Rig · ریگ گرافیکی',icon:'🎮',cost:2600,kw:1.2,etc:0.0018,kind:'gpu',desc:'استخراج Ethereum Classic (ETC)'},
+ stake:{name:'ETH Staking Node',icon:'💠',cost:1800,kw:.18,ethRate:.000012,kind:'stake',desc:'درآمد ETH از استیکینگ؛ بدون استخراج'}
+};
+function initAltRigs(){
+ s.farms.forEach(f=>{f.altRigs=Array.isArray(f.altRigs)?f.altRigs:[]});
+ s.wallets=s.wallets||{};
+ for(const k of ['LTC','DOGE','ETC','ETH'])s.wallets[k]=Number(s.wallets[k]||0);
+}
+function buyAltRig(id){
+ const f=activeFarm(),d=ALT_RIGS[id];if(!f||!d)return;
+ if(s.cash<d.cost)return notify('سرمایه کافی نیست','برای خرید این دستگاه USDT بازی کافی ندارید.');
+ const factor=Math.max(.88,1-(s.research?.power||0)*.04);const used=(f.mines.reduce((a,m)=>a+defs[m.type].kw,0)+f.altRigs.reduce((a,r)=>a+ALT_RIGS[r.type].kw,0))*factor;
+ if(used+d.kw*factor>f.power)return notify('ظرفیت برق کافی نیست','ابتدا ظرفیت برق همین فارم را ارتقا دهید.');
+ s.cash-=d.cost;f.altRigs.push({type:id,health:100});
+ log('خرید '+d.name+' برای فارم '+f.country+' به مبلغ $'+fmt(d.cost,0));
+ render();notify('تجهیزات خریداری شد',d.name+' به فارم اضافه شد.');
+}
+function renderAltRigs(){
+ const shop=document.getElementById('altMiningShop');
+ if(shop)shop.innerHTML=Object.entries(ALT_RIGS).map(([id,d])=>`<div class="item"><div class="ico">${d.icon}</div><div class="grow"><b>${d.name}</b><small>${d.desc}<br>برق: ${d.kw} kW · قیمت: $${fmt(d.cost,0)}</small></div><button class="btn" onclick="buyAltRig('${id}')">خرید</button></div>`).join('');
+ const list=document.getElementById('altRigList'),f=activeFarm();
+ if(list&&f)list.innerHTML=f.altRigs.length?f.altRigs.map((r,i)=>{const d=ALT_RIGS[r.type];return `<div class="item"><div class="ico">${d.icon}</div><div class="grow"><b>${d.name}</b><small>سلامت ${Math.round(r.health)}٪ · برق ${d.kw} kW<br>${d.desc}</small></div><button class="btn sell" onclick="sellAltRig(${i})">فروش</button></div>`}).join(''):'<div class="sub">هنوز تجهیزات استخراج جایگزین نصب نشده است.</div>';
+}
+function sellAltRig(i){
+ const f=activeFarm(),r=f?.altRigs?.[i];if(!r)return;const d=ALT_RIGS[r.type],value=Math.round(d.cost*.65*(r.health/100));
+ f.altRigs.splice(i,1);s.cash+=value;log('فروش '+d.name+' به مبلغ $'+value);render();notify('فروش انجام شد','$'+fmt(value,0)+' به کیف پول اضافه شد.');
+}
+function altRigStats(f){
+ let kw=0,ltc=0,doge=0,etc=0,eth=0;
+ for(const r of (f.altRigs||[])){const d=ALT_RIGS[r.type],health=(r.health||100)/100;kw+=d.kw;if(d.ltc)ltc+=d.ltc*health*MINING_SPEED;if(d.doge)doge+=d.doge*health*MINING_SPEED;if(d.etc)etc+=d.etc*health*MINING_SPEED;if(d.ethRate)eth+=d.ethRate*health*MINING_SPEED;}
+ return {kw,ltc,doge,etc,eth};
+}
+const tickAllFarmsV08=tickAllFarms;
+tickAllFarms=function(dt){
+ let altCost=0;
+ for(const f of s.farms){
+  const a=altRigStats(f),baseKw=f.mines.reduce((v,m)=>v+defs[m.type].kw,0);
+  const canRun=baseKw+a.kw+f.coolingLevel*.35<=f.power;
+  if(canRun){
+   s.wallets.LTC=(s.wallets.LTC||0)+a.ltc*dt/3600;
+   s.wallets.DOGE=(s.wallets.DOGE||0)+a.doge*dt/3600;
+   s.wallets.ETC=(s.wallets.ETC||0)+a.etc*dt/3600;
+   s.wallets.ETH=(s.wallets.ETH||0)+a.eth*dt/3600;
+   const rate=(places.find(p=>p.name===f.country)||places[0]).electric;
+   altCost+=a.kw*rate*dt/3600;
+   (f.altRigs||[]).forEach(r=>{r.health=Math.max(0,r.health-(f.coolingLevel?.00012:.0003)*dt/60+(f.staff.tech?.025*dt/60:0));});
+  }
+ }
+ tickAllFarmsV08(dt);
+ s.cash-=altCost;
+};
+const renderV08Before=render;
+render=function(){renderV08Before();renderAltRigs();};
+initAltRigs();
+render();
+
+
+
+
+// ===== CRYPTO EMPIRE v0.9: R&D, mining contracts, equipment insurance =====
+const V09_RESEARCH={
+ hash:{name:'بهینه‌سازی هش‌ریت',icon:'⚡',desc:'افزایش ۶٪ تولید BTC در هر سطح',base:900},
+ power:{name:'مهندسی مصرف برق',icon:'🔋',desc:'کاهش ۴٪ مصرف برق تجهیزات در هر سطح',base:1100},
+ durability:{name:'نگهداری پیش‌بینانه',icon:'🧰',desc:'کاهش ۱۸٪ استهلاک دستگاه‌ها در هر سطح',base:800},
+ alt:{name:'فناوری استخراج چندارزی',icon:'🪙',desc:'افزایش ۸٪ تولید ارزهای جایگزین در هر سطح',base:1000}
+};
+const V09_CONTRACTS=[
+ {id:'btc001',name:'تحویل محموله بیت‌کوین',desc:'درآمدزایی از استخراج و تحویل ۰٫۰۰۱۵ BTC',kind:'btc',target:.0015,reward:420},
+ {id:'alt001',name:'تأمین سبد آلت‌کوین',desc:'تولید مجموعاً ۱۰۰۰ واحد DOGE از فارم‌ها',kind:'doge',target:1000,reward:350},
+ {id:'rig001',name:'توسعه ظرفیت صنعتی',desc:'خرید و نصب ۲ دستگاه استخراج جدید',kind:'rig',target:2,reward:600},
+ {id:'btc002',name:'قرارداد بلوکی ویژه',desc:'استخراج ۰٫۰۰۴ BTC در مهلت قرارداد',kind:'btc',target:.004,reward:1250}
+];
+function initV09(){
+ s.research=s.research||{hash:0,power:0,durability:0,alt:0};
+ for(const k of Object.keys(V09_RESEARCH))s.research[k]=Math.max(0,Math.min(3,Number(s.research[k]||0)));
+ s.v09Stats=s.v09Stats||{btc:0,doge:0,rigs:0};
+ s.activeContract=s.activeContract||null;s.contractProgress=Number(s.contractProgress||0);s.contractElapsed=Number(s.contractElapsed||0);s.insurance=!!s.insurance;s.insuranceElapsed=Number(s.insuranceElapsed||0);
+}
+function buyResearchV09(key){
+ const d=V09_RESEARCH[key],lv=s.research[key];if(!d||lv>=3)return;
+ const cost=d.base*(lv+1)*(lv+1);if(s.cash<cost)return notify('سرمایه کافی نیست','برای این تحقیق به $'+fmt(cost,0)+' نیاز دارید.');
+ s.cash-=cost;s.research[key]++;log('تحقیق '+d.name+' به سطح '+s.research[key]+' ارتقا یافت.');render();notify('تحقیق تکمیل شد',d.name+' اکنون سطح '+s.research[key]+' است و روی تمام فارم‌ها اثر می‌گذارد.');
+}
+function renderV09(){
+ const rl=document.getElementById('researchList');if(rl)rl.innerHTML=Object.entries(V09_RESEARCH).map(([k,d])=>{let lv=s.research[k],cost=d.base*(lv+1)*(lv+1);return `<div class="item"><div class="ico">${d.icon}</div><div class="grow"><b>${d.name} · سطح ${lv}/3</b><small>${d.desc}<br>هزینه ارتقای بعدی: ${lv>=3?'تکمیل شده':'$'+fmt(cost,0)}</small><div class="progress"><i style="width:${lv/3*100}%"></i></div></div><button class="btn" ${lv>=3?'disabled':''} onclick="buyResearchV09('${k}')">${lv>=3?'تکمیل':'تحقیق'}</button></div>`}).join('');
+ const ca=document.getElementById('contractActive'),cl=document.getElementById('contractList');
+ if(ca){if(!s.activeContract)ca.innerHTML='<div class="mini-card">قرارداد فعالی ندارید. یکی از پیشنهادها را انتخاب کنید.</div>';else{let c=V09_CONTRACTS.find(x=>x.id===s.activeContract);let pct=Math.min(100,s.contractProgress/c.target*100);ca.innerHTML=`<div class="mini-card"><b>📌 ${c.name}</b>${c.desc}<div class="progress"><i style="width:${pct}%"></i></div><div class="tiny">پیشرفت: ${fmt(s.contractProgress,c.kind==='btc'?6:0)} / ${fmt(c.target,c.kind==='btc'?4:0)} · زمان باقی‌مانده: ${Math.max(0,72-s.contractElapsed).toFixed(1)} ساعت بازی</div><div class="mini-actions"><button class="btn" ${pct<100?'disabled':''} onclick="claimContractV09()">دریافت $${c.reward}</button><button class="btn secondary" onclick="cancelContractV09()">لغو قرارداد</button></div></div>`}}
+ if(cl)cl.innerHTML=V09_CONTRACTS.filter(c=>c.id!==s.activeContract).map(c=>`<div class="item"><div class="grow"><b>${c.name}</b><small>${c.desc}<br>پاداش: $${fmt(c.reward,0)} · مهلت: ۷۲ ساعت بازی</small></div><button class="btn secondary" ${s.activeContract?'disabled':''} onclick="acceptContractV09('${c.id}')">پذیرش</button></div>`).join('');
+ const ii=document.getElementById('insuranceInfo');if(ii)ii.innerHTML=`<div class="mini-card"><b>${s.insurance?'🟢 بیمه فعال است':'⚪ بیمه غیرفعال است'}</b>حق بیمه روزانه: $25<br><span class="tiny">هزینه تعمیرات واجد شرایط با بیمه: ۵۰٪ تخفیف · کسر حق بیمه هر ۲۴ ساعت بازی</span></div>`;
+ const ib=document.getElementById('insuranceBtn');if(ib)ib.textContent=s.insurance?'لغو بیمه':'فعال‌سازی بیمه';
+}
+function acceptContractV09(id){if(s.activeContract)return notify('قرارداد فعال','ابتدا قرارداد فعلی را تمام یا لغو کنید.');let c=V09_CONTRACTS.find(x=>x.id===id);if(!c)return;s.activeContract=id;s.contractProgress=0;s.contractElapsed=0;log('قرارداد «'+c.name+'» پذیرفته شد.');render();}
+function cancelContractV09(){s.activeContract=null;s.contractProgress=0;s.contractElapsed=0;log('قرارداد فعال لغو شد.');render();}
+function claimContractV09(){let c=V09_CONTRACTS.find(x=>x.id===s.activeContract);if(!c||s.contractProgress<c.target)return;s.cash+=c.reward;log('قرارداد «'+c.name+'» تکمیل شد؛ پاداش $'+c.reward+' دریافت شد.');s.activeContract=null;s.contractProgress=0;s.contractElapsed=0;render();notify('قرارداد تکمیل شد','$'+fmt(c.reward,0)+' پاداش به کیف پول اضافه شد.');}
+function toggleInsuranceV09(){if(!s.insurance&&s.cash<25)return notify('سرمایه ناکافی','برای فعال‌سازی بیمه حداقل $25 لازم است.');s.insurance=!s.insurance;s.insuranceElapsed=0;log(s.insurance?'بیمه تجهیزات فعال شد.':'بیمه تجهیزات لغو شد.');render();}
+const basePowerUsedV09=powerUsed;
+powerUsed=function(){return basePowerUsedV09()*Math.max(.88,1-(s.research?.power||0)*.04);};
+const farmStatsV09=farmStats;
+farmStats=function(f){let st=farmStatsV09(f),r=s.research||{};let powerFactor=Math.max(.88,1-(r.power||0)*.04);st.kw*=powerFactor;st.cost*=powerFactor;st.valid=st.kw<=f.power;st.btc*=1+(r.hash||0)*.06;st.wear*=Math.max(.35,1-(r.durability||0)*.18);st.net=st.btc*price-st.cost;return st;};
+const altStatsV09=altRigStats;
+altRigStats=function(f){let a=altStatsV09(f),r=s.research||{};let pf=Math.max(.88,1-(r.power||0)*.04),af=1+(r.alt||0)*.08;a.kw*=pf;a.ltc*=af;a.doge*=af;a.etc*=af;a.eth*=af;return a;};
+const tickV09=tickAllFarms;
+tickAllFarms=function(dt){
+ const oldBtc=Number(s.btc||0),oldDoge=Number(s.wallets?.DOGE||0),oldRigs=(s.farms||[]).reduce((n,f)=>n+f.mines.length+(f.altRigs||[]).length,0);
+ tickV09(dt);
+ const mined=Math.max(0,(s.btc||0)-oldBtc),doge=Math.max(0,(s.wallets?.DOGE||0)-oldDoge),rigs=(s.farms||[]).reduce((n,f)=>n+f.mines.length+(f.altRigs||[]).length,0);
+ s.v09Stats.btc+=mined;s.v09Stats.doge+=doge;s.v09Stats.rigs+=Math.max(0,rigs-oldRigs);
+ if(s.activeContract){let c=V09_CONTRACTS.find(x=>x.id===s.activeContract);if(c){s.contractElapsed+=dt/3600;if(c.kind==='btc')s.contractProgress+=mined;else if(c.kind==='doge')s.contractProgress+=doge;if(s.contractElapsed>=72&&s.contractProgress<c.target){log('مهلت قرارداد «'+c.name+'» پایان یافت.');s.activeContract=null;s.contractProgress=0;s.contractElapsed=0;}}}
+ if(s.insurance){s.insuranceElapsed+=dt/3600;while(s.insuranceElapsed>=24){s.insuranceElapsed-=24;if(s.cash>=25){s.cash-=25;log('حق بیمه روزانه $25 پرداخت شد.');}else{s.insurance=false;log('بیمه به‌دلیل عدم پرداخت حق بیمه غیرفعال شد.');notify('بیمه غیرفعال شد','موجودی کافی برای پرداخت حق بیمه روزانه وجود نداشت.');break;}}}
+};
+const renderV09Before=render;
+render=function(){renderV09Before();renderV09();};
+initV09();
+// Count installed equipment for industrial contracts and apply the actual insured service price.
+const buyMinerV09=buyMiner;
+buyMiner=function(type){const before=activeFarm()?.mines?.length||0;buyMinerV09(type);const after=activeFarm()?.mines?.length||0;if(after>before){s.v09Stats.rigs+=after-before;if(s.activeContract==='rig001')s.contractProgress=Math.min(2,s.contractProgress+after-before);save();}};
+const buyAltRigV09=buyAltRig;
+buyAltRig=function(id){const before=activeFarm()?.altRigs?.length||0;buyAltRigV09(id);const after=activeFarm()?.altRigs?.length||0;if(after>before){s.v09Stats.rigs+=after-before;if(s.activeContract==='rig001')s.contractProgress=Math.min(2,s.contractProgress+after-before);save();}};
+repair=function(){const cost=s.insurance?25:50;if(s.cash<cost)return notify('موجودی ناکافی','برای سرویس به $'+cost+' نیاز دارید.');s.cash-=cost;s.mines.forEach(m=>m.health=100);(activeFarm()?.altRigs||[]).forEach(r=>r.health=100);log('تجهیزات فارم سرویس شدند؛ هزینه $'+cost+(s.insurance?' با تخفیف بیمه':''));render();};
+render();
+
+
+// ===== CRYPTO EMPIRE V1.0: holding company, equity market and rival acquisitions =====
+function initV10(){
+ s.v10=s.v10||{};
+ s.v10.sharesTotal=1000000;
+ s.v10.sharesSold=Math.max(0,Math.min(400000,Number(s.v10.sharesSold||0)));
+ s.v10.listed=!!s.v10.listed;
+ s.v10.acquired=s.v10.acquired||[];
+ s.v10.stockHistory=Array.isArray(s.v10.stockHistory)?s.v10.stockHistory:[];
+ s.v10.investorCount=Number(s.v10.investorCount||0);
+ s.v10.lastStockValue=Number(s.v10.lastStockValue||0);
+}
+function companyValueV10(){
+ const farms=s.farms||[];
+ const equipment=farms.reduce((sum,f)=>sum+(f.mines||[]).reduce((a,m)=>a+(defs[m.type]?.cost||0)*(m.health||100)/100,0)+(f.altRigs||[]).reduce((a,r)=>a+(ALT_RIGS[r.type]?.cost||0)*(r.health||100)/100,0),0);
+ const land=farms.reduce((a,f)=>a+(places.find(x=>x.name===f.country)?.land||0),0);
+ const crypto=Object.entries(s.wallets||{}).reduce((a,[k,v])=>a+(k==='BTC'?0:Number(v||0)*(V07_COINS[k]?coinPrice(k):0)),0)+Number(s.btc||0)*price;
+ const tech=Object.values(s.research||{}).reduce((a,v)=>a+Number(v||0),0)*1800;
+ const debt=Number(s.loan||0)+Number(s.interest||0);
+ return Math.max(1000,Math.round(Number(s.cash||0)+equipment+land+crypto+tech-debt));
+}
+function sharePriceV10(){return companyValueV10()/s.v10.sharesTotal;}
+function renderV10(){
+ const val=companyValueV10(),sp=sharePriceV10(),owned=100-s.v10.sharesSold/s.v10.sharesTotal*100;
+ const summary=document.getElementById('corpSummary');
+ if(summary)summary.innerHTML=`<div class="market-mini"><small>ارزش کل شرکت</small><b>$${fmt(val,0)}</b></div><div class="market-mini"><small>قیمت هر سهم</small><b>$${fmt(sp,4)}</b></div><div class="market-mini"><small>مالکیت شما</small><b>${fmt(owned,1)}٪</b></div><div class="market-mini"><small>شرکت‌های خریداری‌شده</small><b>${s.v10.acquired.length}</b></div>`;
+ const stock=document.getElementById('stockInfo');
+ if(stock)stock.innerHTML=`<div class="mini-card"><b>${s.v10.listed?'🟢 شرکت در بورس بازی پذیرفته شده':'⚪ شرکت هنوز خصوصی است'}</b>ارزش بازار: $${fmt(val,0)}<br>قیمت سهم: $${fmt(sp,4)}<br>سهام واگذارشده: ${fmt(s.v10.sharesSold/s.v10.sharesTotal*100,1)}٪ · سهام باقی‌مانده برای واگذاری: ${fmt(40-s.v10.sharesSold/s.v10.sharesTotal*100,1)}٪</div>`;
+ const acq=document.getElementById('acquisitionList');
+ if(acq)acq.innerHTML=(s.rivals||[]).map((r,i)=>{const cost=Math.round(Math.max(800,r.capital*1.35+r.power*2.5));return `<div class="item"><div class="ico">🏢</div><div class="grow"><b>${r.name}</b><small>قدرت استخراج: ${fmt(r.power,0)} TH/s · ارزش خرید: $${fmt(cost,0)}</small></div><button class="btn" onclick="acquireRivalV10(${i})" ${s.cash<cost?'disabled':''}>خرید شرکت</button></div>`}).join('')||'<div class="mini-card">تمام رقبای فعلی خریداری شده‌اند؛ شرکت شما به بازیگر اصلی بازار تبدیل شده است.</div>';
+ const gi=document.getElementById('globalInvestment');if(gi)gi.innerHTML=`<div class="mini-card"><b>صندوق توسعه جهانی</b>تعداد فارم‌ها: ${farmsCountV10()} · کشورها: ${[...new Set((s.farms||[]).map(f=>f.country))].join('، ')}<div class="tiny">برای توسعه بین‌المللی از بخش «جهان» فارم جدید بساز؛ ارزش زمین و تجهیزات در ارزش شرکت محاسبه می‌شود.</div></div>`;
+}
+function farmsCountV10(){return (s.farms||[]).length;}
+function listCompanyV10(){
+ if(s.v10.listed)return notify('عرضه انجام شده','شرکت شما قبلاً وارد بورس بازی شده است.');
+ if(s.v10.sharesSold+100000>400000)return notify('محدودیت سهام','حداکثر ۴۰٪ سهام قابل واگذاری است.');
+ const amount=Math.round(companyValueV10()*.10*.9);s.v10.sharesSold+=100000;s.v10.listed=true;s.cash+=amount;s.v10.investorCount++;log('عرضه اولیه ۱۰٪ سهام انجام شد؛ $'+fmt(amount,0)+' سرمایه جذب شد.');render();notify('عرضه اولیه موفق','$'+fmt(amount,0)+' سرمایه جدید وارد شرکت شد.');
+}
+function sellInvestorStakeV10(percent){
+ if(!Number.isFinite(percent)||percent<=0)return;
+ const shares=Math.round(s.v10.sharesTotal*percent/100);
+ if(s.v10.sharesSold+shares>400000)return notify('محدودیت مالکیت','بیش از ۴۰٪ سهام قابل واگذاری نیست.');
+ const amount=Math.round(companyValueV10()*percent/100*.88);
+ s.v10.sharesSold+=shares;s.v10.investorCount++;s.cash+=amount;log('سرمایه‌گذار جدید '+percent+'٪ سهام را خرید؛ $'+fmt(amount,0)+' جذب سرمایه.');render();notify('سرمایه‌گذاری انجام شد','$'+fmt(amount,0)+' به سرمایه شرکت اضافه شد.');
+}
+function acquireRivalV10(index){
+ const r=s.rivals?.[index];if(!r)return;
+ const cost=Math.round(Math.max(800,r.capital*1.35+r.power*2.5));
+ if(s.cash<cost)return notify('سرمایه کافی نیست','برای خرید این شرکت به $'+fmt(cost,0)+' نیاز دارید.');
+ if(!confirm('شرکت «'+r.name+'» با قیمت $'+fmt(cost,0)+' خریداری و ادغام شود؟'))return;
+ s.cash-=cost;s.v10.acquired.push({name:r.name,power:r.power,capital:r.capital});s.rivals.splice(index,1);
+ // The acquired hashrate is represented as a permanent corporate group bonus.
+ s.v10.acquiredPower=Number(s.v10.acquiredPower||0)+Number(r.power||0);
+ log('شرکت رقیب «'+r.name+'» خریداری شد؛ '+fmt(r.power,0)+' TH/s به قدرت گروه اضافه شد.');render();notify('ادغام موفق','شرکت رقیب خریداری شد و قدرت استخراج آن به گروه شما پیوست.');
+}
+const allPowerV10=allPower;
+allPower=function(){return allPowerV10()+Number(s.v10?.acquiredPower||0)};
+const saveV10=save;
+save=function(){if(s.v10){s.v10.lastStockValue=companyValueV10();s.v10.stockHistory.push({t:Date.now(),v:sharePriceV10()});if(s.v10.stockHistory.length>100)s.v10.stockHistory.shift();}saveV10();};
+const renderV10Before=render;
+render=function(){renderV10Before();renderV10();};
+initV10();
+render();
+
+</script></body></html>
